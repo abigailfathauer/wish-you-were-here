@@ -16,23 +16,6 @@ credits: true
 
 As I approached this project, I found myself fascinated by this lost form of communication and soon turned to my collection of 19th century postcards to examine what people were sharing within them. I was especially interested in how people approached their travels and how they communicated their travel experiences with others. "Wish You Were Here" was born of this research query. This repository exists to collect detailed metadata about the postcards in my collection and to make them more widely searchable and shareable for researchers, genealogists, and those who may be generally interested in antique ephemera.
 
-## Create your own Metadata
+## About the Author
 
-To create metadata compatible with this CollectionBuilder-Sheets instance the best way to get started is to make of copy of our template in Google Drive:
-
-[CollectionBuilder Metadata Template](https://docs.google.com/spreadsheets/d/1Uv9ytll0hysMOH1j-VL1lZx6PWvc1zf3L35sK_4IuzI/copy?usp=sharing){:.btn .btn-outline-primary}
-{:.text-center}
-
-Alternatively, you can [download the template CSV]({{ '/assets/metadata-template.csv' | relative_url }}) and work on your local machine.
-We suggest editing your CSV using [LibreOffice](https://www.libreoffice.org/) Calc, [OpenRefine](https://openrefine.org/), or Google Sheets (and do not suggest using Excel, since Excel's CSV output is not correctly formatted).
-
-Describe your items in your copy of the template, following the [Metadata Guidelines]({{ '/metadata.html' | relative_url }}). 
-
-Once you have items added you can test your metadata by clicking the "Change the Metadata" button above.
-
-## Learn More
-
-For full details of creating your own collection site, visit [CollectionBuilder Documentation](https://collectionbuilder.github.io/cb-docs/)!
-
-The template repository features four objects from the University of Idaho Library's [Digital Collections](https://www.lib.uidaho.edu/digital). 
-Featured image by [JJ Ying on Unsplash](https://unsplash.com/photos/WmnsGyaFnCQ).
+Abigail Fathauer is a dual degree Master of Library Science and Master of English student at Indiana University Bloomington. She received her B.A in English Literature from DePauw University before beginning her dual masters degrees in 2025. She is slated to graduate from IUB in summer of 2027. Abigail's research interests are in medieval literature and material culture, archives and rare books, and youth services librarianship. When she isn't working towards her degrees, you can find Abigail crocheting, reading, or hanging out with her cat.  
