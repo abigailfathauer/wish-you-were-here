@@ -16,6 +16,10 @@ credits: true
 
 As I approached this project, I found myself fascinated by this lost form of communication and soon turned to my collection of 19th century postcards to examine what people were sharing within them. I was especially interested in how people approached their travels and how they communicated their travel experiences with others. "Wish You Were Here" was born of this research query. This repository exists to collect detailed metadata about the postcards in my collection and to make them more widely searchable and shareable for researchers, genealogists, and those who may be generally interested in antique ephemera.
 
+## About The Postcards
+
+The preliminary 24 postcards featured in PICK UP HERE
+
 ## About the Author
 
 Abigail Fathauer is a dual degree Master of Library Science and Master of English student at Indiana University Bloomington. She received her B.A in English Literature from DePauw University before beginning her dual masters degrees in 2025. She is slated to graduate from IUB in summer of 2027. Abigail's research interests are in medieval literature and material culture, archives and rare books, and youth services librarianship. When she isn't working towards her degrees, you can find Abigail crocheting, reading, or hanging out with her cat.  
