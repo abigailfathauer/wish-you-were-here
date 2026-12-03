@@ -26,6 +26,8 @@ The "Golden Age of Postcards" began in the 1900 and ended in 1918, although post
 
 During this period, gradual changes to the look and feel of postcards began. In 1907, postcards began to feature the "divided back" that remains a central structural element to this day (Smithsonian). Prior to this period, postcards often only had space for an address on the back, leaving messages to be written on the front. However, with the creation of divided backs, postcards could accommodate both a message (typically on the left hand side) and an address (typically on the right hand side). 
 
+{% include feature/image.html objectid="objects/wish-postcard-0067-back.jpg" caption= "Example of a postcard without the divided back, 'Beach Scene at Atlantic City, N.J., 1906'"  %}
+
 Many of the Golden Age postcards were printed by German printers, who created collectible, high-quality cards. However, as World War I began in 1914, United States printers began to take over this trade. With less advanced printers and less money due to the war, the quality of postcards began to decrease and people began purchasing them less, leading to the end of the Golden Age (Smithsonian). Around this time, U.S. printers began creating a white border around the postcard's image in an attempt to cut costs, a practice that has since become an aesthetic element of some modern postcards. 
 
 In the 1930s, two new postcard technologies developed. The first of these was the linen postcard, which was popularized by the printer Curt Teich & Co. in 1931. Newly developed printer processes allowed for higher quality paper with increased rag quantities, more efficient printing, and more colorful artwork. While the postcard did not become 
