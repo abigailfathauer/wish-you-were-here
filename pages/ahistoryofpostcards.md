@@ -30,6 +30,8 @@ Many of the Golden Age postcards were printed by German printers, who created co
 
 In the 1930s, two new postcard technologies developed. The first of these was the linen postcard, which was popularized by the printer Curt Teich & Co. in 1931 (Smithsonian). Newly developed printer processes allowed for higher quality paper with increased rag quantities, more efficient printing, and more colorful artwork. While the postcard did not become as popular as it was during the Golden Age, the increase in quality renewed interest in collecting and sending postcards. Around the same time, the Union Oil Company began to sell photochrom (ie. ink-based photo-lithography) postcards (Smithsonian). Similar to linen postcards, these photochrom postcards were higher in quality and more colorful, making them popular for collection and communication. 
 
+{% include feature/card.html header="The Snowy Range and Lake Marie, Wyoming, 1959" text="An example of a photochrom postcard." objectid="wish-postcard-0070-front.jpg" width="25" centered=true %}
+
 Although the production and sale of postcards was briefly interrupted by World War II, postcards continued to be popular forms of communication until the late 1990s, at which point email became the preferred alternative. 
 ## Modern-Day Postcards ##
 
