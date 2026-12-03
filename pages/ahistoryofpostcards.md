@@ -20,6 +20,7 @@ The postcard as we know it was patented in the United States by John P. Charlton
 <img width="2138" height="1326" alt="Expositionpostalcard1893" src="https://github.com/user-attachments/assets/59ae628b-1bef-48cb-8773-f49297d56ee9" />
 	<sub> Accessed via Creative Commons License, courtesy of [the Smithsonian National Postal Museum](https://postalmuseum.si.edu/object/npm_2000.2007.5). </sub>
 
+
 The "Golden Age of Postcards" began in the 1900 and ended in 1918, although postcards continued to be purchased, sent, or kept after this period (Nigro 2015). During this period, postcards became increasingly depictive of American life, travel, and tourism. World Postcard Day cites one British newspaper, which said in August 1899 that
 > "The illustrated postcard craze, like the influenza, has spread to these islands from the Continent, where it has been raging with considerable severity."
 
