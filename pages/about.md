@@ -8,7 +8,7 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/wish-postcard-0070-front.jpg objectid="/assets/img/jj-ying-WmnsGyaFnCQ-unsplash_opt.jpg" %}
+{% include feature/wish-postcard-0070-front.jpg objectid="objects/wish-postcard-0070-front.jpg" %}
 
 ## About "Wish You Were Here"
 
