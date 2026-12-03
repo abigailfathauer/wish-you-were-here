@@ -21,7 +21,7 @@ The postcard as we know it was patented in the United States by John P. Charlton
 	<sub> Accessed via Creative Commons License, courtesy of the Smithsonian National Postal Museum. </sub>
 
 
-The "Golden Age of Postcards" began in the 1900 and ended in 1918, although postcards continued to be purchased, sent, or kept after this period (Nigro 2015). During this period, postcards became increasingly depictive of American life, travel, and tourism. World Postcard Day cites one British newspaper, which said in August 1899 that
+The "Golden Age of Postcards" began in the 1900 and ended in 1918, although postcards continued to be purchased, sent, or kept after this period (Nigro 2015). During this period, postcards became increasingly depictive of American life, travel, and tourism. World Postcard Day cites one British newspaper, which said in August 1899 that:
 > "The illustrated postcard craze, like the influenza, has spread to these islands from the Continent, where it has been raging with considerable severity."
 
 During this period, gradual changes to the look and feel of postcards began. In 1907, postcards began to feature the "divided back" that remains a central structural element to this day (Smithsonian). Prior to this period, postcards often only had space for an address on the back, leaving messages to be written on the front. However, with the creation of divided backs, postcards could accommodate both a message (typically on the left hand side) and an address (typically on the right hand side). 
