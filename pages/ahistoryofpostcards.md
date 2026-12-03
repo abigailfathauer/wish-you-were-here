@@ -17,7 +17,7 @@ By the 19th century, decorated envelopes continued to develop. In the mid-1800s,
 
 The postcard as we know it was patented in the United States by John P. Charlton in 1871, following Congress' approval of privately sold postal cards (Smithsonian). The next year, on June 8, Congress also approved government production of these cards. By the end of the 19th century, postcards had grown in popularity, becoming increasingly central to U.S. culture and communication. The 1893 Chicago World's Fair is often noted as the event that launched postcards' popularity, as millions gathered and purchased publisher Charles W Goldsmith's postcards to send home or as souvenirs (World Postcard Day). 
 
-<img width="2138" height="1326" alt="Expositionpostalcard1893" src="https://github.com/user-attachments/assets/59ae628b-1bef-48cb-8773-f49297d56ee9" caption="Accessed via Creative Commons License, courtesy of the Smithsonian National Postcard Museum" />
+<img width="1069" height="663" alt="Expositionpostalcard1893" src="https://github.com/user-attachments/assets/59ae628b-1bef-48cb-8773-f49297d56ee9" caption="Accessed via Creative Commons License, courtesy of the Smithsonian National Postcard Museum" />
 	<sub> Accessed via Creative Commons License, courtesy of the Smithsonian National Postal Museum. </sub>
 
 
