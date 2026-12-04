@@ -1,11 +1,11 @@
-display_name,stub,dropdown-parent
-Home,/,
-Browse,/browse.html,
-Subjects,/subjects.html,
-Locations,/locations.html,
-Map,/map.html,
-Timeline,/timeline.html,
-About,/about.html,
-A History of Postcards,/historyofpostcards.html,
-Data,/data.html,
-Metadata Application Profile,/metadata-application-profile.html,
+display_name,stub
+Home,/
+Browse,/browse.html
+Subjects,/subjects.html
+Locations,/locations.html
+Map,/map.html
+Timeline,/timeline.html
+Data,/data.html
+Metadata Application Profile,/metadata-application-profile.html
+A History of Postcards,/historyofpostcards.html
+About,/about.html
