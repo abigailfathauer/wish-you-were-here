@@ -8,7 +8,7 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="objects/wish-postcard-0070-front.jpg" %}
+{% include feature/jumbotron.html objectid="objects/wish-postcard-0028-front.jpg" %}
 
 ## About "Wish You Were Here"
 
