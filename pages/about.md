@@ -22,4 +22,7 @@ The preliminary 24 postcards featured in "Wish You Were Here" come from my perso
 
 ## About the Author
 
-[Abigail Fathauer](https://www.linkedin.com/in/abigail-fathauer-183403225/) is a dual degree Master of Library Science and Master of English student at Indiana University Bloomington. She received her B.A in English Literature from DePauw University before beginning her dual masters degrees in 2025. She is slated to graduate from IUB in summer of 2027. Abigail's research interests are in medieval literature and material culture, archives and rare books, and youth services librarianship. When she isn't working towards her degrees, you can find Abigail crocheting, reading, or hanging out with her cat.  
+<img width="512" height="341.5" alt="Abby-headshot-1024x683" src="https://github.com/user-attachments/assets/38c5f9c5-39e9-49e1-a162-db57161c315b" />
+
+
+[Abigail Fathauer](https://www.linkedin.com/in/abigail-fathauer-183403225/) is a dual degree Master of Library Science and Master of English student at Indiana University Bloomington. She received her B.A in English Literature from DePauw University before beginning her dual masters degrees in 2025. She is slated to graduate from IUB in summer of 2027. Abigail's research interests are in medieval literature and material culture, archives and rare books, and youth services librarianship. When she isn't working towards her degrees, you can find Abigail crocheting, reading, or hanging out with her cat. 
